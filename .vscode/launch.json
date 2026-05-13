@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "BC Local Container",
+      "type": "al",
+      "request": "launch",
+      "server": "http://bc-prod-dev",
+      "serverInstance": "BC",
+      "authentication": "UserPassword",
+      "startupObjectType": "Page",
+      "startupObjectId": 50230,
+      "tenant": "default",
+      "schemaUpdateMode": "Synchronize",
+      "launchBrowser": true
+    }
+  ]
+}
